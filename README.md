@@ -1,4 +1,4 @@
-# Reinforcement Meme Optimizer AI 🤖😂
+# Reinforcement Meme Optimizer AI
 
 > An AI that learns your sense of humor using your webcam and Reinforcement Learning.
 
