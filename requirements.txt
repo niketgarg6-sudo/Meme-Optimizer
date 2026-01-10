@@ -1,0 +1,8 @@
+mediapipe
+opencv-python
+numpy
+matplotlib
+tensorflow
+scikit-learn
+PyQt6
+requests
