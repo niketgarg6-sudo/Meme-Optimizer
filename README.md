@@ -29,7 +29,7 @@ This project builds a "Sense of Humor" AI. It shows you memes, watches your faci
 
 2.  **Install Dependencies**:
     ```bash
-    pip install mediapipe opencv-python numpy matplotlib tensorflow scikit-learn PyQt6
+    pip install -r requirements.txt
     ```
 
 3.  **Prepare Memes**:
