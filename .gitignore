@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+memes/
+memes_tmp/
+archive.zip
+face_landmarker.task
+meme_preferences.json
+.vscode/
+.idea/
