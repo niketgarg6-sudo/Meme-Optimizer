@@ -35,7 +35,6 @@ This project builds a "Sense of Humor" AI. It shows you memes, watches your faci
 3.  **Prepare Memes**:
     *   Create a folder named `memes` in the project directory.
     *   Put your `.jpg`, `.png`, or `.webp` meme images inside.
-    *   *Note: The script will download sample memes if the folder is empty.*
 
 ## 🎮 Usage
 
